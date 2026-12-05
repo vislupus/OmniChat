@@ -1,0 +1,45 @@
+# ---- Private signing material (NEVER commit) ----
+signing/*
+!signing/bootstrap.ps1
+!signing/README.md
+!signing/signing-state.json
+!signing/release-cert.der
+!signing/release-cert.sha256
+# Explicitly private even if the allow-list above changes:
+signing/*.p12
+signing/*.jks
+signing/*.keystore
+signing/*.properties
+signing/.pending/
+signing/.lock
+*.p12
+*.jks
+*.keystore
+
+# ---- Machine-specific / generated ----
+local.properties
+.build-local/
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.log
+
+# ---- Outputs ----
+dist/
+
+# ---- IDE / OS ----
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Kotlin 2.x compiler session data
+.kotlin/
+
+# Built apps never belong in git (publish them as GitHub release assets)
+*.apk
+*.aab

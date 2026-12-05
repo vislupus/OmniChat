@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "project": "OmniChat",
+  "applicationId": "com.vislupus.omnichat",
+  "module": "app",
+  "toolchain": {
+    "jdkPreferredMajor": 21,
+    "jdkAcceptedMajors": [
+      17,
+      21,
+      22,
+      23
+    ],
+    "gradle": "8.11.1",
+    "agp": "8.7.3",
+    "kotlin": "2.1.20",
+    "compileSdk": 35,
+    "targetSdk": 35,
+    "minSdk": 26,
+    "minBuildToolsMajor": 34
+  },
+  "release": {
+    "tasks": [
+      ":app:testDebugUnitTest",
+      ":app:lintRelease",
+      ":app:assembleRelease"
+    ],
+    "apk": "app/build/outputs/apk/release/app-release.apk",
+    "dist": "dist/app-release.apk"
+  },
+  "debug": {
+    "tasks": [
+      ":app:assembleDebug"
+    ],
+    "apk": "app/build/outputs/apk/debug/app-debug.apk",
+    "applicationId": "com.vislupus.omnichat.debug",
+    "launchActivity": "com.vislupus.omnichat.MainActivity"
+  },
+  "signingGuard": {
+    "note": "Public, non-secret record of the release signing identity. Filled in automatically on first build; never edit by hand.",
+    "state": "initialized",
+    "certSha256": "1e07046ca1b248c9861e296e560043ffa9f1c1579f785be47de5478446c256c1",
+    "alias": "release",
+    "initializedUtc": null
+  }
+}

@@ -187,4 +187,3 @@ on 2027-01-06, so the default cloud voice is Gemini.
 
 [MIT](LICENSE) © 2026 Nikola Bozhinov. Third-party components and icons:
 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
-"# OmniChat" 

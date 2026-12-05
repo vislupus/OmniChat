@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cloud providers are always HTTPS. Cleartext is permitted at the platform level only
+     so that a self-hosted OpenAI-compatible server on the local network (Ollama, LM Studio)
+     can be reached; the app itself rejects http:// for any non-private host
+     (see net/EndpointPolicy.kt). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

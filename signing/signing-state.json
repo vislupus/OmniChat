@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "com.vislupus.omnichat",
+  "policy": "new-app-authorized",
+  "policyNote": "Genuinely new app with no prior signing identity: the first build may create exactly one release key. After that the state becomes 'ready' and the key is never regenerated.",
+  "release": {
+    "state": "unused"
+  },
+  "debug": {
+    "state": "absent"
+  }
+}
